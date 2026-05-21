@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Улсын хүн ам таах тоглоом</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="game-container">
+    <!-- Zuun baruun background -->
+    <div class="zuun-bg"></div>
+    <div class="baruun-bg"></div>
+    <div class="overlay"></div>
+    <!-- Onoo -->
+    <div class="score-board">
+      <div>High Score: <span id="highScore">0</span></div>
+      <div>Score: <span id="score">0</span></div>
+    </div>
+    <!-- Undsen heseg -->
+    <div class="game-content">
+      <!-- ZUun -->
+      <div class="country-panel left-panel">
+        <h1 id="leftCountry">Mongolia</h1>
+        <p>has</p>
+        <h2 id="leftPopulation">3,500,000</h2>
+        <p>population</p>
+      </div>
+      <!--vs-->
+      <div class="vs-circle">VS</div>
+      <!--barun -->
+      <div class="country-panel right-panel">
+        <h1 id="rightCountry">Japan</h1>
+        <p>has</p>
+        <button id="higherBtn">Higher ▲</button>
+        <button id="lowerBtn">Lower ▼</button>
+        <p>
+          population than <span id="compareCountry">Mongolia</span>
+        </p>
+      </div>
+    </div>
+    <!-- message -->
+    <div id="message" class="message"></div>
+    <!--restart -->
+    <button id="restartBtn" class="restart-btn">Дахин эхлэх</button>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
